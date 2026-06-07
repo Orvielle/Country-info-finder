@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Country Info Finder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Country Info Finder</h1>
+
+    <div class="search">
+      <input id="query" type="text" placeholder="Enter country name (e.g. Canada)" />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="message" class="message hidden"></div>
+
+    <section id="result" class="result hidden">
+      <div class="flag"><img id="flagImg" src="" alt="country flag"></div>
+      <div class="details">
+        <h2 id="countryName"></h2>
+        <ul>
+          <li><strong>Capital:</strong> <span id="capital"></span></li>
+          <li><strong>Region:</strong> <span id="region"></span></li>
+          <li><strong>Population:</strong> <span id="population"></span></li>
+          <li><strong>Currencies:</strong> <span id="currencies"></span></li>
+          <li><strong>Languages:</strong> <span id="languages"></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <p>Data from <a href="https://restcountries.com/" target="_blank" rel="noopener">REST Countries API</a></p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
